@@ -1,12 +1,12 @@
 # Olá! 👋
 Meu nome é Bernardo Vassão, curso bacharel em Sistemas de Informação na Universidade Federal do Rio Grande (FURG). <br>
-Atualmente, estou no quinto semestre do curso. <br>
+Atualmente, estou no sexto semestre do curso. <br>
 Tenho interesse em desenvolvimento back-end, engenharia de dados e inteligência artificial. <br>
 Quer entrar em contato comigo? Mande um email para bernardo.bazareli@gmail.com :)
 
 ## Hi! 👋
 My name is Bernardo Vassão, I am currently a student pursuing a Bachelor's degree in Information Systems at Universidade Federal do Rio Grande (FURG).<br>
-I am currently in the fifth semester of the course. <br>
+I am currently in the sixth semester of the course. <br>
 I am interested in back-end development, data engineering and artificial intelligence. <br>
 Want to get in touch with me? Send an email to bernardo.bazareli@gmail.com :)
 
